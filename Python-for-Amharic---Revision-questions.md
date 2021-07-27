@@ -1,31 +1,34 @@
-# Python in Amharic
+# Pretest
 
 ## What is programming
 
 - Write a short description of programming
-- List down some of the importance of python programming language
-- What version of python are you currently using? 
+- List down some of the importance of Python programming language
+- What version of python that you are currently using? 
 - What code editor are you using?
-- What is the python interactive shell?
-- How do you open the python interactive shell and how do you close it?
-- What is the extension of the python script file?
+- What is the Python interactive shell?
+- How do you open the Python interactive shell and how do you close it?
+- What is the extension of the Python script file?
 
 ## Comments
 
 - What is the use of a comment in programming
-- Write a single line python comment
-- Write a multiline python comment
+- Write a single line Python comment
+- Write a multiline Python comment
 
 ## Data types
 
 - List all the data types you know and give one example for each data types
+- How do you check Python data types?
   
 ## Variables
 
 - Declare a variable of all data types
-- Check the type of your variables using type
+- Check the data types of your variables
   
 ## Operations
+
+You have 4 and 3 as operands. Do the following operations(addition, subtraction, multiplication, division, modulus, floor division, exponentiation)
 
 ### Getting user input
 
@@ -37,7 +40,7 @@ Enter the current year: 2020
 You are 70 years old.
 ```
 
-Write a small script that can calculate the weight of an object on earth. The program asks user to enter mass and calculate the weight.
+Write a small script that can calculate the weight of an object on Earth. The program asks user to enter mass and calculate the weight.
 
 ```sh
 Enter your weight: 100
@@ -283,4 +286,3 @@ dIV0SSUTgAdKwStr
 - Write a function that checks if all the items of the array are the same data type.
 
 - Write a function that returns an array of seven random numbers in a range of 0-9. All the numbers must be unique.
-  
